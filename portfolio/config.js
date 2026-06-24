@@ -280,7 +280,7 @@ const PORTFOLIO = {
       degree:  "B.Tech – Computer Science & Engineering",
       school:  "Chhattisgarh Swami Vivekanand Technical University",
       location:"Bhilai, Chhattisgarh",
-      cgpa:    "7.89 / 10",
+      cgpa:    "8.23 / 10",
       year:    "2019 – 2023",
     },
     {
@@ -288,7 +288,7 @@ const PORTFOLIO = {
       school:  "Carmel Convent School",
       location:"Bishrampur, Chhattisgarh",
       cgpa:    "",
-      year:    "",
+      year:    "2018 - 2019",
     },
   ],
 

@@ -278,6 +278,31 @@ function renderEducationCerts() {
       <div class="cert-issuer">${c.issuer}</div>
     </div>
   `).join('');
+
+  // Render completion certificates if they exist
+  if (PORTFOLIO.completionCertificates && PORTFOLIO.completionCertificates.length > 0) {
+    const compCertHtml = `
+      <div class="completion-certs-section" style="margin-top: 3rem;">
+        <div class="section-title">📜 Completion <span class="accent">Certificates</span></div>
+        <div class="completion-certs-grid">
+          ${PORTFOLIO.completionCertificates.map((cert, i) => `
+            <div class="completion-cert-card reveal" style="transition-delay:${i*0.1}s">
+              <div class="cert-emoji">${cert.icon}</div>
+              <div class="cert-company">${cert.company}</div>
+              <div class="cert-cert-title">${cert.title}</div>
+              <div class="cert-year">${cert.date}</div>
+              <a href="${cert.file}" target="_blank" class="cert-download-btn" download>
+                📥 Download Certificate
+              </a>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    `;
+    // Append to certifications section
+    const certSection = document.querySelector('#certifications');
+    certSection.querySelector('.section-inner').insertAdjacentHTML('beforeend', compCertHtml);
+  }
 }
 
 /* ─── CONTACT ─── */

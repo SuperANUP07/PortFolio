@@ -319,6 +319,33 @@ const PORTFOLIO = {
   ],
 
   /* ─────────────────────────────────────────
+     COMPLETION CERTIFICATES (Downloadable)
+  ───────────────────────────────────────── */
+  completionCertificates: [
+    {
+      icon:     "🏢",
+      company:  "TCS",
+      title:    "TCS Completion Certificate",
+      date:     "2025",
+      file:     "assets/certificates/TCS_completion_certificate.pdf",
+    },
+    {
+      icon:     "🏢",
+      company:  "Deloitte",
+      title:    "Deloitte Completion Certificate",
+      date:     "2025",
+      file:     "assets/certificates/Deloitte_completion_certificate.pdf",
+    },
+    {
+      icon:     "💳",
+      company:  "Mastercard",
+      title:    "Mastercard Completion Certificate",
+      date:     "2025",
+      file:     "assets/certificates/Master-Card_completion_certificate.pdf",
+    },
+  ],
+
+  /* ─────────────────────────────────────────
      SOCIAL / CONTACT LINKS
   ───────────────────────────────────────── */
   contact: {
